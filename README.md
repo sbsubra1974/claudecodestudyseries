@@ -4,6 +4,8 @@
 
 Each article is a downloadable Word `.doc`, has its own generated cover image, cites its sources, and is organised against the categories of Anthropic's Claude Code documentation. Where the documentation had no suitable category, new categories and sub-categories were created.
 
+Disclaimer: The course structure is derived from my personal notes and the Anthropic online content I refer to during my work and study. While AI was used to generate the course files, each file was reviewed and updated by me (where necessary) prior to the upload. I am accountable for the content in each of these files and other content in this repo.
+
 ## Contents
 
 - [Who this is for](#who-this-is-for)
